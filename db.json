@@ -1,0 +1,121 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "employer1",
+      "password": "password123",
+      "role": "employer",
+      "companyName": "Tech Corp",
+      "email": "employer@techcorp.com",
+      "phone": "13800138001"
+    },
+    {
+      "id": "2",
+      "username": "candidate1",
+      "password": "password123",
+      "role": "candidate",
+      "email": "candidate@example.com",
+      "phone": "13800138002"
+    },
+    {
+      "id": "3",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "email": "admin@jobportal.com",
+      "phone": "13800138003"
+    },
+    {
+      "id": "63a2",
+      "username": "1234563",
+      "password": "123456",
+      "confirmPassword": "123456",
+      "role": "candidate",
+      "email": "12345@qq.com",
+      "phone": "13364084638",
+      "companyName": ""
+    },
+    {
+      "id": "03ae",
+      "username": "testuser",
+      "password": "test123",
+      "role": "candidate",
+      "email": "test@example.com",
+      "phone": "13800138000"
+    },
+    {
+      "id": "8e88",
+      "username": "testuser1763955091961",
+      "password": "test123",
+      "role": "candidate",
+      "email": "test@example.com",
+      "phone": "13800138000"
+    },
+    {
+      "id": "0f04",
+      "username": "testuser123",
+      "password": "password123",
+      "confirmPassword": "password123",
+      "role": "candidate",
+      "email": "test@example.com",
+      "phone": "13800138000",
+      "companyName": "测试公司"
+    },
+    {
+      "id": "d3e8",
+      "username": "testuser123",
+      "password": "password123",
+      "confirmPassword": "password123",
+      "role": "candidate",
+      "email": "test@example.com",
+      "phone": "13800138000",
+      "companyName": "测试公司"
+    },
+    {
+      "id": "1568",
+      "username": "11111",
+      "password": "123456",
+      "confirmPassword": "123456",
+      "role": "candidate",
+      "email": "123452@qq.com",
+      "phone": "13364054637",
+      "companyName": ""
+    }
+  ],
+  "jobs": [
+    {
+      "id": "1",
+      "title": "前端开发工程师",
+      "companyId": 1,
+      "companyName": "Tech Corp",
+      "salaryRange": "10K-20K",
+      "location": "北京",
+      "description": "负责公司产品的前端开发工作，包括页面设计、交互实现等。要求熟悉Vue.js、React等前端框架。",
+      "experience": "3-5年",
+      "education": "本科",
+      "createdAt": "2025-08-11T01:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "后端开发工程师",
+      "companyId": 1,
+      "companyName": "Tech Corp",
+      "salaryRange": "15K-25K",
+      "location": "上海",
+      "description": "负责服务器端开发，包括API设计、数据库设计等。要求熟悉Node.js、Java等后端技术。",
+      "experience": "3-5年",
+      "education": "本科",
+      "createdAt": "2025-08-11T02:00:00Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "1",
+      "userId": 2,
+      "jobId": 1,
+      "appliedAt": "2025-08-11T01:30:00Z",
+      "contact": "13800138002",
+      "status": "pending"
+    }
+  ]
+}
